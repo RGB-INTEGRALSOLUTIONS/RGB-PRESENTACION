@@ -12,7 +12,7 @@
 
 [![Status](https://img.shields.io/badge/status-PROPOSED-yellow?style=flat-square)](README.md)
 [![Repos](https://img.shields.io/badge/repos-1%20propuesto-lightgrey?style=flat-square)](#índice-de-repositorios)
-[![License](https://img.shields.io/badge/license-por%20definir-lightgrey?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![Powered by](https://img.shields.io/badge/Powered%20by-The%20Van%20Cartier%20Authority-9cf?style=flat-square)](https://github.com/the-VanCartier-Authority)
 
 **Software · IA · Automatización · Consultoría**
@@ -33,7 +33,7 @@
 
 ## Índice de repositorios
 
-> La cuenta de GitHub **RGB-INTEGRALSOLUTIONS** tiene hoy **0 repositorios publicados**. La columna *Estado* usa el vocabulario del Application Bible Standard v1.0.0: **PROPOSED ≠ IMPLEMENTED ≠ VERIFIED**.
+> La cuenta de GitHub **RGB-INTEGRALSOLUTIONS** tiene hoy **1 repositorio publicado**: este índice. La columna *Estado* usa el vocabulario del Application Bible Standard v1.0.0: **PROPOSED ≠ IMPLEMENTED ≠ VERIFIED**.
 
 | # | Producto | Qué es | Estado | Repo |
 |---|---|---|---|---|
